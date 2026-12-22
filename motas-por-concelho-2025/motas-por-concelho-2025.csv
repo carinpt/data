@@ -1,0 +1,309 @@
+concelho,distrito,nuts3,populacao_2023,motos_2015,motos_2019,motos_2024,motos_2025,crescimento_2019_2025_pct,motos_por_1000_hab,comparavel
+Albergaria-a-Velha,Aveiro,Região de Aveiro,26118,750,1040,1610,1625,56.2,62.2,sim
+Anadia,Aveiro,Região de Aveiro,28831,835,1211,1817,1910,57.7,66.2,sim
+Arouca,Aveiro,Área Metropolitana do Porto,21360,861,1202,1883,1876,56.1,87.8,sim
+Aveiro,Aveiro,Região de Aveiro,89592,1935,3158,4534,4642,47.0,51.8,sim
+Castelo de Paiva,Aveiro,Tâmega e Sousa,15743,305,577,1053,1046,81.3,66.4,sim
+Espinho,Aveiro,Área Metropolitana do Porto,32210,432,651,1121,1112,70.8,34.5,sim
+Estarreja,Aveiro,Região de Aveiro,27431,676,925,1465,1515,63.8,55.2,sim
+Mealhada,Aveiro,Região de Coimbra,19758,549,977,1458,1377,40.9,69.7,sim
+Murtosa,Aveiro,Região de Aveiro,10274,243,342,613,660,93.0,64.2,sim
+Oliveira de Azeméis,Aveiro,Área Metropolitana do Porto,69109,1684,2472,3716,3918,58.5,56.7,sim
+Oliveira do Bairro,Aveiro,Região de Aveiro,25227,628,1011,1573,1638,62.0,64.9,sim
+Ovar,Aveiro,Região de Aveiro,57192,1128,1599,2617,2611,63.3,45.7,sim
+Santa Maria da Feira,Aveiro,Área Metropolitana do Porto,141386,2541,4694,7659,7494,59.7,53.0,sim
+Sever do Vouga,Aveiro,Região de Aveiro,11476,463,582,792,824,41.6,71.8,sim
+São João da Madeira,Aveiro,Área Metropolitana do Porto,23995,442,505,762,923,82.8,38.5,sim
+Vagos,Aveiro,Região de Aveiro,24622,1020,1316,1852,1953,48.4,79.3,sim
+Vale de Cambra,Aveiro,Área Metropolitana do Porto,22008,888,1158,1591,1622,40.1,73.7,sim
+Águeda,Aveiro,Região de Aveiro,50154,1186,1858,2939,3006,61.8,59.9,sim
+Ílhavo,Aveiro,Região de Aveiro,42249,1397,2128,2979,2979,40.0,70.5,nao
+Angra do Heroísmo,Açores,Região Autónoma dos Açores,34782,903,1151,1597,1581,37.4,45.5,sim
+Calheta (São Jorge),Açores,Região Autónoma dos Açores,3451,229,240,262,276,15.0,80.0,nao
+Corvo,Açores,Região Autónoma dos Açores,416,13,21,35,36,71.4,86.5,nao
+Horta,Açores,Região Autónoma dos Açores,14995,709,789,1143,1209,53.2,80.6,sim
+Lagoa (São Miguel),Açores,Região Autónoma dos Açores,14369,276,342,525,546,59.6,38.0,sim
+Lajes das Flores,Açores,Região Autónoma dos Açores,1399,60,74,111,112,51.4,80.1,nao
+Lajes do Pico,Açores,Região Autónoma dos Açores,4530,145,155,200,205,32.3,45.3,nao
+Madalena,Açores,Região Autónoma dos Açores,6613,170,229,323,324,41.5,49.0,nao
+Nordeste,Açores,Região Autónoma dos Açores,4401,93,76,136,137,80.3,31.1,nao
+Ponta Delgada,Açores,Região Autónoma dos Açores,70946,1823,2346,3378,3457,47.4,48.7,sim
+Povoação,Açores,Região Autónoma dos Açores,5643,104,129,202,209,62.0,37.0,nao
+Praia da Vitória,Açores,Região Autónoma dos Açores,19740,475,510,775,779,52.7,39.5,sim
+Ribeira Grande,Açores,Região Autónoma dos Açores,31694,437,566,924,945,67.0,29.8,sim
+Santa Cruz da Graciosa,Açores,Região Autónoma dos Açores,4123,155,189,215,233,23.3,56.5,nao
+Santa Cruz das Flores,Açores,Região Autónoma dos Açores,2038,80,89,112,129,44.9,63.3,nao
+São Roque do Pico,Açores,Região Autónoma dos Açores,3408,133,173,203,213,23.1,62.5,nao
+Velas,Açores,Região Autónoma dos Açores,5010,216,204,262,297,45.6,59.3,nao
+Vila Franca do Campo,Açores,Região Autónoma dos Açores,10201,125,167,283,296,77.2,29.0,nao
+Vila do Porto,Açores,Região Autónoma dos Açores,5549,233,290,401,451,55.5,81.3,nao
+Aljustrel,Beja,Baixo Alentejo,9051,226,312,428,419,34.3,46.3,sim
+Almodôvar,Beja,Baixo Alentejo,6979,211,314,448,481,53.2,68.9,sim
+Alvito,Beja,Baixo Alentejo,2287,58,74,161,160,116.2,70.0,nao
+Barrancos,Beja,Baixo Alentejo,1429,46,43,65,59,37.2,41.3,nao
+Beja,Beja,Baixo Alentejo,38661,793,1173,1897,1884,60.6,48.7,sim
+Castro Verde,Beja,Baixo Alentejo,7055,185,273,424,434,59.0,61.5,nao
+Cuba,Beja,Baixo Alentejo,4779,103,137,217,220,60.6,46.0,nao
+Ferreira do Alentejo,Beja,Baixo Alentejo,9245,181,251,394,441,75.7,47.7,nao
+Moura,Beja,Baixo Alentejo,13559,333,439,664,701,59.7,51.7,sim
+Mértola,Beja,Baixo Alentejo,6088,160,207,393,379,83.1,62.3,nao
+Odemira,Beja,Alentejo Litoral,44712,737,1099,1553,1649,50.0,36.9,sim
+Ourique,Beja,Baixo Alentejo,5074,138,194,279,282,45.4,55.6,nao
+Serpa,Beja,Baixo Alentejo,14776,369,502,861,857,70.7,58.0,sim
+Vidigueira,Beja,Baixo Alentejo,5546,135,185,277,308,66.5,55.5,nao
+Amares,Braga,Cávado,19367,473,701,1286,1331,89.9,68.7,sim
+Barcelos,Braga,Cávado,120085,2889,5187,8568,8303,60.1,69.1,sim
+Braga,Braga,Cávado,209088,2705,5177,9387,9272,79.1,44.3,sim
+Cabeceiras de Basto,Braga,Ave,15383,374,558,1141,1088,95.0,70.7,sim
+Celorico de Basto,Braga,Tâmega e Sousa,16254,586,1427,2096,1612,13.0,99.2,nao
+Esposende,Braga,Cávado,37866,803,1050,1995,2269,116.1,59.9,sim
+Fafe,Braga,Ave,49598,1381,1662,3089,3592,116.1,72.4,sim
+Guimarães,Braga,Ave,163814,2576,4908,8188,7900,61.0,48.2,sim
+Póvoa de Lanhoso,Braga,Ave,21895,610,975,1696,1774,81.9,81.0,sim
+Terras de Bouro,Braga,Cávado,6357,257,325,533,562,72.9,88.4,sim
+Vieira do Minho,Braga,Ave,11683,378,487,1002,981,101.4,84.0,sim
+Vila Nova de Famalicão,Braga,Ave,140750,2333,4218,7788,7938,88.2,56.4,sim
+Vila Verde,Braga,Cávado,48114,1093,1777,3534,3643,105.0,75.7,sim
+Vizela,Braga,Ave,25102,546,910,1493,1316,44.6,52.4,sim
+Alfândega da Fé,Bragança,Terras de Trás-os-Montes,4298,139,166,261,267,60.8,62.1,nao
+Bragança,Bragança,Terras de Trás-os-Montes,37688,1219,1575,2528,2591,64.5,68.7,sim
+Carrazeda de Ansiães,Bragança,Douro,5304,156,196,286,281,43.4,53.0,nao
+Freixo de Espada à Cinta,Bragança,Douro,3039,88,105,174,195,85.7,64.2,nao
+Macedo de Cavaleiros,Bragança,Terras de Trás-os-Montes,13855,401,563,1084,1054,87.2,76.1,sim
+Miranda do Douro,Bragança,Terras de Trás-os-Montes,6158,302,297,462,451,51.9,73.2,nao
+Mirandela,Bragança,Terras de Trás-os-Montes,21724,598,836,1548,1517,81.5,69.8,sim
+Mogadouro,Bragança,Terras de Trás-os-Montes,8132,213,221,456,455,105.9,56.0,nao
+Torre de Moncorvo,Bragança,Douro,6573,156,224,333,312,39.3,47.5,nao
+Vila Flor,Bragança,Terras de Trás-os-Montes,5792,184,221,365,404,82.8,69.8,nao
+Vimioso,Bragança,Terras de Trás-os-Montes,3782,185,179,237,237,32.4,62.7,nao
+Vinhais,Bragança,Terras de Trás-os-Montes,7335,274,330,433,433,31.2,59.0,sim
+Belmonte,Castelo Branco,Beiras e Serra da Estrela,6076,165,234,368,375,60.3,61.7,nao
+Castelo Branco,Castelo Branco,Beira Baixa,57148,1457,2012,2981,2887,43.5,50.5,sim
+Covilhã,Castelo Branco,Beiras e Serra da Estrela,50165,1052,1716,2601,2440,42.2,48.6,sim
+Fundão,Castelo Branco,Beiras e Serra da Estrela,27377,753,758,1136,1438,89.7,52.5,sim
+Idanha-a-Nova,Castelo Branco,Beira Baixa,8536,240,281,364,355,26.3,41.6,nao
+Oleiros,Castelo Branco,Beira Baixa,4468,176,182,227,259,42.3,58.0,nao
+Penamacor,Castelo Branco,Beira Baixa,4340,197,287,361,250,-12.9,57.6,nao
+Proença-a-Nova,Castelo Branco,Beira Baixa,6946,155,238,317,326,37.0,46.9,nao
+Sertã,Castelo Branco,Médio Tejo,14818,475,716,1088,1133,58.2,76.5,sim
+Vila Velha de Ródão,Castelo Branco,Beira Baixa,3279,71,98,146,144,46.9,43.9,nao
+Vila de Rei,Castelo Branco,Médio Tejo,3227,128,164,212,220,34.1,68.2,nao
+Arganil,Coimbra,Região de Coimbra,11338,398,521,776,804,54.3,70.9,sim
+Cantanhede,Coimbra,Região de Coimbra,35222,1437,2137,2902,3082,44.2,87.5,sim
+Coimbra,Coimbra,Região de Coimbra,154224,3767,5555,8453,8691,56.5,56.4,sim
+Condeixa-a-Nova,Coimbra,Região de Coimbra,17369,537,904,1351,1431,58.3,82.4,sim
+Figueira da Foz,Coimbra,Região de Coimbra,64468,2681,3848,5215,5474,42.3,84.9,sim
+Góis,Coimbra,Região de Coimbra,3824,197,237,347,373,57.4,97.5,nao
+Lousã,Coimbra,Região de Coimbra,17800,610,948,1450,1473,55.4,82.8,sim
+Mira,Coimbra,Região de Coimbra,12576,461,595,857,921,54.8,73.2,sim
+Miranda do Corvo,Coimbra,Região de Coimbra,12188,376,566,831,859,51.8,70.5,sim
+Montemor-o-Velho,Coimbra,Região de Coimbra,24901,1106,1565,2246,2370,51.4,95.2,sim
+Oliveira do Hospital,Coimbra,Região de Coimbra,19845,526,736,1169,1240,68.5,62.5,sim
+Pampilhosa da Serra,Coimbra,Região de Coimbra,3326,94,132,174,183,38.6,55.0,nao
+Penacova,Coimbra,Região de Coimbra,13193,467,585,845,896,53.2,67.9,sim
+Penela,Coimbra,Região de Coimbra,5576,160,241,352,371,53.9,66.5,nao
+Soure,Coimbra,Região de Coimbra,17459,642,1026,1428,1488,45.0,85.2,sim
+Tábua,Coimbra,Região de Coimbra,11533,355,461,700,772,67.5,66.9,sim
+Vila Nova de Poiares,Coimbra,Região de Coimbra,7231,228,361,540,587,62.6,81.2,sim
+Albufeira,Faro,Algarve,61294,1431,2483,4202,4352,75.3,71.0,sim
+Alcoutim,Faro,Algarve,2478,75,95,154,175,84.2,70.6,nao
+Aljezur,Faro,Algarve,7304,212,280,465,488,74.3,66.8,nao
+Castro Marim,Faro,Algarve,7331,223,356,637,667,87.4,91.0,sim
+Faro,Faro,Algarve,78780,2370,4133,6673,6770,63.8,85.9,sim
+Lagoa (Algarve),Faro,Algarve,27917,899,1360,2371,2454,80.4,87.9,sim
+Lagos,Faro,Algarve,40286,953,1787,3023,3059,71.2,75.9,sim
+Loulé,Faro,Algarve,91363,2365,3879,7527,7718,99.0,84.5,sim
+Monchique,Faro,Algarve,5566,195,204,328,335,64.2,60.2,nao
+Olhão,Faro,Algarve,47881,1254,2217,3706,3846,73.5,80.3,nao
+Portimão,Faro,Algarve,75320,1453,2531,4904,5243,107.2,69.6,sim
+Silves,Faro,Algarve,44469,1190,1844,3059,3270,77.3,73.5,sim
+São Brás de Alportel,Faro,Algarve,12168,315,615,960,1010,64.2,83.0,sim
+Tavira,Faro,Algarve,32825,1004,1703,2645,2699,58.5,82.2,sim
+Vila Real de Santo António,Faro,Algarve,22115,452,767,1325,1377,79.5,62.3,sim
+Vila do Bispo,Faro,Algarve,6826,200,280,444,479,71.1,70.2,nao
+Aguiar da Beira,Guarda,Viseu Dão Lafões,4813,123,203,347,359,76.8,74.6,nao
+Almeida,Guarda,Beiras e Serra da Estrela,5639,226,255,308,326,27.8,57.8,nao
+Celorico da Beira,Guarda,Beiras e Serra da Estrela,6552,202,248,449,472,90.3,72.0,nao
+Figueira de Castelo Rodrigo,Guarda,Beiras e Serra da Estrela,4968,144,163,240,258,58.3,51.9,nao
+Fornos de Algodres,Guarda,Beiras e Serra da Estrela,4162,99,158,271,267,69.0,64.2,nao
+Gouveia,Guarda,Beiras e Serra da Estrela,11905,435,510,686,714,40.0,60.0,sim
+Guarda,Guarda,Beiras e Serra da Estrela,40570,1154,1526,2484,2508,64.4,61.8,sim
+Manteigas,Guarda,Beiras e Serra da Estrela,2996,80,90,106,110,22.2,36.7,nao
+Mêda,Guarda,Beiras e Serra da Estrela,4407,159,215,276,295,37.2,66.9,nao
+Pinhel,Guarda,Beiras e Serra da Estrela,8009,315,398,570,602,51.3,75.2,sim
+Sabugal,Guarda,Beiras e Serra da Estrela,9482,350,339,498,618,82.3,65.2,sim
+Seia,Guarda,Beiras e Serra da Estrela,21745,699,957,1370,1425,48.9,65.5,sim
+Trancoso,Guarda,Beiras e Serra da Estrela,8029,361,476,743,752,58.0,93.7,sim
+Vila Nova de Foz Côa,Guarda,Douro,5837,222,297,366,366,23.2,62.7,nao
+Alcobaça,Leiria,Oeste,59157,1469,2555,4314,4252,66.4,71.9,sim
+Alvaiázere,Leiria,Região de Leiria,6218,187,481,620,601,24.9,96.7,nao
+Ansião,Leiria,Região de Leiria,12064,356,287,558,623,117.1,51.6,nao
+Batalha,Leiria,Região de Leiria,16770,544,2017,1147,1092,-45.9,65.1,nao
+Bombarral,Leiria,Oeste,13878,371,456,769,792,73.7,57.1,sim
+Caldas da Rainha,Leiria,Oeste,57277,1270,2099,3222,3291,56.8,57.5,sim
+Castanheira de Pêra,Leiria,Região de Leiria,2697,86,119,193,204,71.4,75.6,nao
+Figueiró dos Vinhos,Leiria,Região de Leiria,5386,184,175,303,352,101.1,65.4,nao
+Leiria,Leiria,Região de Leiria,142208,4510,5973,9386,9408,57.5,66.2,sim
+Marinha Grande,Leiria,Região de Leiria,44616,1046,1554,2502,2545,63.8,57.0,sim
+Nazaré,Leiria,Oeste,16932,557,939,1467,1513,61.1,89.4,sim
+Pedrógão Grande,Leiria,Região de Leiria,3708,157,128,182,233,82.0,62.8,nao
+Peniche,Leiria,Oeste,29746,761,1115,1676,1712,53.5,57.6,sim
+Pombal,Leiria,Região de Leiria,53972,1680,2466,3584,3749,52.0,69.5,sim
+Porto de Mós,Leiria,Região de Leiria,24606,529,840,1495,1493,77.7,60.7,sim
+Óbidos,Leiria,Oeste,13456,395,617,901,924,49.8,68.7,sim
+Alenquer,Lisboa,Oeste,49003,1035,1581,2556,2627,66.2,53.6,sim
+Amadora,Lisboa,Área Metropolitana de Lisboa,196563,2573,4585,7061,6941,51.4,35.3,sim
+Arruda dos Vinhos,Lisboa,Oeste,15714,421,699,966,970,38.8,61.7,sim
+Azambuja,Lisboa,Lezíria do Tejo,22284,490,650,1110,1133,74.3,50.8,sim
+Cadaval,Lisboa,Oeste,13766,389,527,903,952,80.6,69.2,sim
+Cascais,Lisboa,Área Metropolitana de Lisboa,241537,6636,10737,15019,14936,39.1,61.8,sim
+Lisboa,Lisboa,Área Metropolitana de Lisboa,655542,15766,25945,35336,34167,31.7,52.1,sim
+Loures,Lisboa,Área Metropolitana de Lisboa,227301,3997,6577,11497,11644,77.0,51.2,sim
+Lourinhã,Lisboa,Oeste,29007,766,1157,2002,2092,80.8,72.1,sim
+Mafra,Lisboa,Área Metropolitana de Lisboa,93994,2591,4101,6215,6312,53.9,67.2,sim
+Odivelas,Lisboa,Área Metropolitana de Lisboa,180033,2715,4648,7548,7459,60.5,41.4,sim
+Oeiras,Lisboa,Área Metropolitana de Lisboa,185767,4506,7444,10447,10417,39.9,56.1,sim
+Sintra,Lisboa,Área Metropolitana de Lisboa,432915,7910,12916,19557,19118,48.0,44.2,sim
+Sobral de Monte Agraço,Lisboa,Oeste,11404,300,510,782,790,54.9,69.3,sim
+Torres Vedras,Lisboa,Oeste,91589,2287,3588,6952,7166,99.7,78.2,nao
+Vila Franca de Xira,Lisboa,Área Metropolitana de Lisboa,148155,2747,4237,6409,6312,49.0,42.6,sim
+Calheta (Madeira),Madeira,Região Autónoma da Madeira,11268,283,462,746,785,69.9,69.7,sim
+Câmara de Lobos,Madeira,Região Autónoma da Madeira,32018,824,1362,2103,2290,68.1,71.5,sim
+Funchal,Madeira,Região Autónoma da Madeira,112290,4146,6341,9512,9875,55.7,87.9,sim
+Machico,Madeira,Região Autónoma da Madeira,20034,285,487,903,971,99.4,48.5,sim
+Ponta do Sol,Madeira,Região Autónoma da Madeira,8568,240,237,490,530,123.6,61.9,nao
+Porto Moniz,Madeira,Região Autónoma da Madeira,2593,27,62,112,132,112.9,50.9,nao
+Porto Santo,Madeira,Região Autónoma da Madeira,6345,501,634,949,1034,63.1,163.0,sim
+Ribeira Brava,Madeira,Região Autónoma da Madeira,12812,286,400,730,821,105.3,64.1,sim
+Santa Cruz,Madeira,Região Autónoma da Madeira,43330,1295,1973,3094,3341,69.3,77.1,sim
+Santana,Madeira,Região Autónoma da Madeira,6498,149,212,364,370,74.5,56.9,nao
+São Vicente,Madeira,Região Autónoma da Madeira,4755,53,122,230,249,104.1,52.4,nao
+Alter do Chão,Portalegre,Alto Alentejo,3157,68,79,149,153,93.7,48.5,nao
+Arronches,Portalegre,Alto Alentejo,2788,103,118,196,229,94.1,82.1,nao
+Avis,Portalegre,Alto Alentejo,3747,131,186,271,283,52.2,75.5,nao
+Campo Maior,Portalegre,Alto Alentejo,8255,174,191,296,332,73.8,40.2,nao
+Castelo de Vide,Portalegre,Alto Alentejo,3029,112,128,191,198,54.7,65.4,nao
+Crato,Portalegre,Alto Alentejo,3300,100,117,173,189,61.5,57.3,nao
+Elvas,Portalegre,Alto Alentejo,21828,395,533,844,899,68.7,41.2,sim
+Fronteira,Portalegre,Alto Alentejo,3014,110,129,163,166,28.7,55.1,nao
+Gavião,Portalegre,Alto Alentejo,3303,90,117,188,199,70.1,60.2,nao
+Marvão,Portalegre,Alto Alentejo,2945,110,124,163,173,39.5,58.7,nao
+Monforte,Portalegre,Alto Alentejo,2921,63,58,87,97,67.2,33.2,nao
+Nisa,Portalegre,Alto Alentejo,5924,167,220,270,290,31.8,49.0,nao
+Ponte de Sor,Portalegre,Alto Alentejo,15711,350,492,714,741,50.6,47.2,sim
+Portalegre,Portalegre,Alto Alentejo,23870,704,893,1326,1390,55.7,58.2,sim
+Sousel,Portalegre,Alto Alentejo,4473,124,138,207,229,65.9,51.2,nao
+Amarante,Porto,Tâmega e Sousa,52394,1088,1761,3253,3411,93.7,65.1,sim
+Baião,Porto,Tâmega e Sousa,17020,339,559,1106,1131,102.3,66.5,sim
+Felgueiras,Porto,Tâmega e Sousa,57046,1213,1756,3138,3187,81.5,55.9,sim
+Gondomar,Porto,Área Metropolitana do Porto,169122,2662,4235,8050,7813,84.5,46.2,sim
+Lousada,Porto,Tâmega e Sousa,49127,641,1193,2471,2766,131.9,56.3,nao
+Maia,Porto,Área Metropolitana do Porto,140501,2459,4101,6756,6530,59.2,46.5,sim
+Marco de Canaveses,Porto,Tâmega e Sousa,50141,1076,1981,3678,3740,88.8,74.6,sim
+Matosinhos,Porto,Área Metropolitana do Porto,180417,3238,5226,8223,8022,53.5,44.5,sim
+Paredes,Porto,Área Metropolitana do Porto,86924,1511,2592,5248,5023,93.8,57.8,sim
+Paços de Ferreira,Porto,Tâmega e Sousa,56443,899,1702,3109,3125,83.6,55.4,nao
+Penafiel,Porto,Tâmega e Sousa,70849,1343,2272,4483,4547,100.1,64.2,sim
+Porto,Porto,Área Metropolitana do Porto,267236,4160,7674,11990,11800,53.8,44.2,sim
+Póvoa de Varzim,Porto,Área Metropolitana do Porto,70149,1069,1846,3346,3484,88.7,49.7,sim
+Santo Tirso,Porto,Área Metropolitana do Porto,69184,1323,2174,3805,3688,69.6,53.3,sim
+Trofa,Porto,Área Metropolitana do Porto,40759,724,1168,2108,2068,77.1,50.7,sim
+Valongo,Porto,Área Metropolitana do Porto,98264,1494,2478,4546,4456,79.8,45.3,sim
+Vila Nova de Gaia,Porto,Área Metropolitana do Porto,318087,5502,9575,15624,15693,63.9,49.3,sim
+Vila do Conde,Porto,Área Metropolitana do Porto,84710,1464,2316,3805,3846,66.1,45.4,sim
+Abrantes,Santarém,Médio Tejo,35484,965,1262,1865,1961,55.4,55.3,sim
+Alcanena,Santarém,Médio Tejo,13189,349,453,697,699,54.3,53.0,sim
+Almeirim,Santarém,Lezíria do Tejo,23783,516,743,1340,1421,91.3,59.7,sim
+Alpiarça,Santarém,Lezíria do Tejo,7541,278,335,540,565,68.7,74.9,sim
+Benavente,Santarém,Lezíria do Tejo,32678,588,988,1588,1541,56.0,47.2,sim
+Cartaxo,Santarém,Lezíria do Tejo,24901,614,909,1371,1403,54.3,56.3,sim
+Chamusca,Santarém,Lezíria do Tejo,8651,223,259,436,461,78.0,53.3,nao
+Constância,Santarém,Médio Tejo,3916,135,186,301,307,65.1,78.4,nao
+Coruche,Santarém,Lezíria do Tejo,17773,503,592,861,885,49.5,49.8,sim
+Entroncamento,Santarém,Médio Tejo,22883,463,661,931,972,47.0,42.5,sim
+Ferreira do Zêzere,Santarém,Médio Tejo,7966,267,331,562,586,77.0,73.6,sim
+Golegã,Santarém,Lezíria do Tejo,5584,125,184,258,265,44.0,47.5,nao
+Mação,Santarém,Médio Tejo,6275,185,235,347,383,63.0,61.0,nao
+Ourém,Santarém,Médio Tejo,47159,1261,1867,2858,3015,61.5,63.9,sim
+Rio Maior,Santarém,Lezíria do Tejo,24464,386,718,1325,1380,92.2,56.4,sim
+Salvaterra de Magos,Santarém,Lezíria do Tejo,23079,651,948,1692,1720,81.4,74.5,sim
+Santarém,Santarém,Lezíria do Tejo,66711,1304,1805,2898,2942,63.0,44.1,sim
+Sardoal,Santarém,Médio Tejo,3654,117,129,218,236,82.9,64.6,nao
+Tomar,Santarém,Médio Tejo,37446,1130,1559,2378,2460,57.8,65.7,sim
+Torres Novas,Santarém,Médio Tejo,35445,1185,1473,2408,2424,64.6,68.4,sim
+Vila Nova da Barquinha,Santarém,Médio Tejo,7469,195,297,449,466,56.9,62.4,nao
+Alcochete,Setúbal,Área Metropolitana de Lisboa,20067,443,512,873,937,83.0,46.7,sim
+Alcácer do Sal,Setúbal,Alentejo Litoral,11920,337,428,832,810,89.3,68.0,sim
+Almada,Setúbal,Área Metropolitana de Lisboa,197221,3749,6410,9492,9677,51.0,49.1,sim
+Barreiro,Setúbal,Área Metropolitana de Lisboa,87938,935,1481,2581,2512,69.6,28.6,sim
+Grândola,Setúbal,Alentejo Litoral,14903,404,519,778,822,58.4,55.2,sim
+Moita,Setúbal,Área Metropolitana de Lisboa,74300,1003,1547,2651,2712,75.3,36.5,sim
+Montijo,Setúbal,Área Metropolitana de Lisboa,64411,1061,1576,2678,2701,71.4,41.9,sim
+Palmela,Setúbal,Área Metropolitana de Lisboa,73249,1773,2743,4804,4941,80.1,67.5,sim
+Santiago do Cacém,Setúbal,Alentejo Litoral,29697,945,1115,1719,1807,62.1,60.8,sim
+Seixal,Setúbal,Área Metropolitana de Lisboa,188623,2823,4792,8122,8113,69.3,43.0,sim
+Sesimbra,Setúbal,Área Metropolitana de Lisboa,58124,1693,2865,4357,4422,54.3,76.1,sim
+Setúbal,Setúbal,Área Metropolitana de Lisboa,137653,2976,4813,8029,8026,66.8,58.3,sim
+Sines,Setúbal,Alentejo Litoral,16678,441,570,907,930,63.2,55.8,sim
+Arcos de Valdevez,Viana do Castelo,Alto Minho,20416,837,1124,1573,1723,53.3,84.4,sim
+Caminha,Viana do Castelo,Alto Minho,16967,553,872,1209,1238,42.0,73.0,sim
+Melgaço,Viana do Castelo,Alto Minho,7197,281,451,639,699,55.0,97.1,sim
+Monção,Viana do Castelo,Alto Minho,18267,622,938,1473,1528,62.9,83.6,sim
+Paredes de Coura,Viana do Castelo,Alto Minho,8725,323,430,609,669,55.6,76.7,sim
+Ponte da Barca,Viana do Castelo,Alto Minho,11121,315,411,701,743,80.8,66.8,sim
+Ponte de Lima,Viana do Castelo,Alto Minho,42084,1035,1515,2796,2827,86.6,67.2,sim
+Valença,Viana do Castelo,Alto Minho,15351,418,580,828,895,54.3,58.3,sim
+Viana do Castelo,Viana do Castelo,Alto Minho,91336,2490,3553,5315,5594,57.4,61.2,sim
+Vila Nova de Cerveira,Viana do Castelo,Alto Minho,9960,364,474,683,707,49.2,71.0,sim
+Alijó,Vila Real,Douro,10161,281,320,592,624,95.0,61.4,sim
+Boticas,Vila Real,Alto Tâmega,4781,155,183,320,358,95.6,74.9,nao
+Chaves,Vila Real,Alto Tâmega,37508,1127,1437,2463,2573,79.1,68.6,sim
+Mesão Frio,Vila Real,Douro,3456,41,59,137,155,162.7,44.8,nao
+Mondim de Basto,Vila Real,Ave,6215,205,287,523,549,91.3,88.3,nao
+Montalegre,Vila Real,Alto Tâmega,8746,205,284,519,533,87.7,60.9,nao
+Murça,Vila Real,Douro,5201,140,191,377,376,96.9,72.3,nao
+Peso da Régua,Vila Real,Douro,14639,233,311,546,549,76.5,37.5,sim
+Ribeira de Pena,Vila Real,Alto Tâmega,5875,165,234,394,402,71.8,68.4,nao
+Sabrosa,Vila Real,Douro,5528,181,251,409,431,71.7,78.0,nao
+Santa Marta de Penaguião,Vila Real,Douro,6142,136,177,333,338,91.0,55.0,nao
+Valpaços,Vila Real,Alto Tâmega,14288,570,690,1177,1250,81.2,87.5,sim
+Vila Pouca de Aguiar,Vila Real,Alto Tâmega,11641,422,567,1046,1030,81.7,88.5,sim
+Vila Real,Vila Real,Douro,52139,1417,2156,4157,4096,90.0,78.6,sim
+Armamar,Viseu,Douro,5460,131,178,269,269,51.1,49.3,nao
+Carregal do Sal,Viseu,Viseu Dão Lafões,9406,342,443,740,735,65.9,78.1,sim
+Castro Daire,Viseu,Viseu Dão Lafões,13359,435,661,1263,1233,86.5,92.3,sim
+Cinfães,Viseu,Tâmega e Sousa,17626,301,607,1753,1511,148.9,85.7,nao
+Lamego,Viseu,Douro,24513,560,814,1443,1422,74.7,58.0,sim
+Mangualde,Viseu,Viseu Dão Lafões,19131,449,734,1168,1211,65.0,63.3,sim
+Moimenta da Beira,Viseu,Douro,9639,278,326,511,511,56.7,53.0,sim
+Mortágua,Viseu,Região de Coimbra,9182,275,359,518,556,54.9,60.6,sim
+Nelas,Viseu,Viseu Dão Lafões,13560,414,624,874,941,50.8,69.4,sim
+Oliveira de Frades,Viseu,Viseu Dão Lafões,10283,276,434,739,747,72.1,72.6,sim
+Penalva do Castelo,Viseu,Viseu Dão Lafões,7130,235,341,502,545,59.8,76.4,sim
+Penedono,Viseu,Douro,2472,108,126,181,202,60.3,81.7,nao
+Resende,Viseu,Tâmega e Sousa,9641,179,243,397,428,76.1,44.4,nao
+Santa Comba Dão,Viseu,Viseu Dão Lafões,10951,398,524,756,773,47.5,70.6,sim
+Sernancelhe,Viseu,Douro,4874,169,158,281,339,114.6,69.6,nao
+Sátão,Viseu,Viseu Dão Lafões,11131,392,530,815,841,58.7,75.6,sim
+São João da Pesqueira,Viseu,Douro,6557,181,243,377,395,62.6,60.2,nao
+São Pedro do Sul,Viseu,Viseu Dão Lafões,15583,697,942,1328,1392,47.8,89.3,sim
+Tabuaço,Viseu,Douro,4570,142,165,305,301,82.4,65.9,nao
+Tarouca,Viseu,Douro,7234,170,239,482,491,105.4,67.9,nao
+Tondela,Viseu,Viseu Dão Lafões,26447,840,1321,2054,2118,60.3,80.1,sim
+Vila Nova de Paiva,Viseu,Viseu Dão Lafões,4305,139,203,351,399,96.6,92.7,nao
+Viseu,Viseu,Viseu Dão Lafões,106199,2451,4063,6764,6797,67.3,64.0,sim
+Vouzela,Viseu,Viseu Dão Lafões,9581,330,446,664,706,58.3,73.7,sim
+Alandroal,Évora,Alentejo Central,5095,114,243,384,301,23.9,59.1,nao
+Arraiolos,Évora,Alentejo Central,6729,110,191,324,342,79.1,50.8,nao
+Borba,Évora,Alentejo Central,6612,162,171,272,296,73.1,44.8,nao
+Estremoz,Évora,Alentejo Central,12883,268,331,495,543,64.0,42.1,sim
+Montemor-o-Novo,Évora,Alentejo Central,16430,399,523,880,891,70.4,54.2,sim
+Mora,Évora,Alentejo Central,4120,108,123,199,200,62.6,48.5,nao
+Mourão,Évora,Alentejo Central,2519,58,88,153,162,84.1,64.3,nao
+Portel,Évora,Alentejo Central,5754,71,175,254,253,44.6,44.0,nao
+Redondo,Évora,Alentejo Central,6448,164,188,329,359,91.0,55.7,nao
+Reguengos de Monsaraz,Évora,Alentejo Central,10536,228,270,476,604,123.7,57.3,nao
+Vendas Novas,Évora,Alentejo Central,12571,246,374,638,632,69.0,50.3,sim
+Viana do Alentejo,Évora,Alentejo Central,5500,148,169,316,344,103.6,62.5,nao
+Vila Viçosa,Évora,Alentejo Central,7443,180,185,332,336,81.6,45.1,nao
+Évora,Évora,Alentejo Central,58070,1543,1952,3247,3318,70.0,57.1,nao

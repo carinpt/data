@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se usar estes dados, cite: CarIn.pt, com dados da ASF e do INE."
+title: "Motociclos com seguro por concelho, Portugal, 2015–2025"
+type: dataset
+authors:
+  - name: "CarIn.pt"
+    website: "https://carin.pt/"
+date-released: 2026-12-14
+version: "2025"
+license: CC-BY-4.0
+url: "https://carin.pt/estudos/motas-por-concelho-2025/"
+repository: "https://gitlab.com/carin-pt/data"
+keywords:
+  - Portugal
+  - motociclos
+  - motorcycles
+  - concelhos
+  - ASF
+  - INE
